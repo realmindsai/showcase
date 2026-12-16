@@ -11,7 +11,7 @@ window.SHOWCASE_DATA = {
           name: "Hansard",
           subtitle: "Today in the Parliament",
           url: "https://hansard.realmindsai.com.au/",
-          repo: "dewoller/hansard",
+          repo: "realmindsai/hansard",
           repoPrivate: true,
           year: "2026",
           sector: "Civic tech",
